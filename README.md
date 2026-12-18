@@ -6,7 +6,7 @@
 
 지역사회 문제해결형 빅데이터/AI 활용 공모전 **총장상** · 5인 팀 · 변수 설계 · 전처리 · 모델링 담당 (400m 버퍼 공간 결합은 팀 작업)
 
-**프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/ee783f9aaedb83f8bc8201316c19546a)**
+**프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/16783f9aaedb82ef8b7a013624a4a2ca)**
 
 **발표 자료 → [Google Drive](https://drive.google.com/drive/folders/1Ac1GMCaAklMXE8dvyiYfkBpVHTeQ6yIT)**
 
